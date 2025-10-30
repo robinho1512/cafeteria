@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pagamento - Coffee Ember</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="pagamento-container">
+    <img src="assets/logo.png" class="logo-central">
+    <h2>Pagamento</h2>
+    <p>Total a pagar: R$ <span id="valorFinal">0</span></p>
+    <button onclick="confirmarPagamento()">✅ Pagar</button>
+    <a href="carrinho.html" class="voltar">← Voltar</a>
+  </div>
+
+  <script>
+    const valorFinal = document.getElementById('valorFinal');
+    const carrinhoFinal = JSON.parse(localStorage.getItem('carrinho')) || [];
+    let totalFinal = carrinhoFinal.reduce((acc, item) => acc + item.preco, 0);
+    valorFinal.textContent = totalFinal;
+
+    function confirmarPagamento() {
+      alert(`Pagamento de R$ ${totalFinal} confirmado!`);
+      localStorage.removeItem('carrinho');
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>

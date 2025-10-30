@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Início - Coffee Ember</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="carrinho-topo">
+    <a href="carrinho.html" title="Ver Carrinho">🛒 Carrinho</a>
+    <span>Total: R$ <span id="total">0</span></span>
+  </header>
+
+  <div class="home-container">
+    <img src="assets/logo.png" alt="Logo Coffee Ember" class="logo-central">
+    <h2>Itens em Destaque</h2>
+
+    <div class="item-destaque">
+      <p>☕ Café Gourmet — <strong>R$ 12</strong></p>
+      <button onclick="adicionarCarrinho('Café Gourmet', 12)">🛒</button>
+      <button onclick="comprarItem(12)">🛍️</button>
+    </div>
+
+    <div class="item-destaque">
+      <p>🍰 Torta de Limão — <strong>R$ 16</strong></p>
+      <button onclick="adicionarCarrinho('Torta de Limão', 16)">🛒</button>
+      <button onclick="comprarItem(16)">🛍️</button>
+    </div>
+
+    <div class="item-destaque">
+      <p>🥐 Croissant de Amêndoas — <strong>R$ 14</strong></p>
+      <button onclick="adicionarCarrinho('Croissant de Amêndoas', 14)">🛒</button>
+      <button onclick="comprarItem(14)">🛍️</button>
+    </div>
+  </div>
+
+  <div class="menu-emoji">
+    <a href="cardapio.html" title="Cardápio">📋</a>
+    <a href="configuraçoes.html" title="Configurações">⚙️</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

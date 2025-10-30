@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sair - Coffee Ember</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="config-container">
+    <img src="assets/logo.png" class="logo-central">
+    <h2>Tem certeza que deseja sair da sua conta?</h2>
+    <div class="botoes-sair">
+      <button onclick="confirmarSaida()">✅ Sim</button>
+      <a href="configuracoes.html"><button>❌ Não</button></a>
+    </div>
+  </div>
+
+  <script>
+    function confirmarSaida() {
+      alert("Você saiu da sua conta.");
+      window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>

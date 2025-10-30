@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cardápio - Coffee Ember</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cardapio-container">
+    <img src="assets/logo.png" alt="Logo Coffee Ember" class="logo-central">
+    <h2>Nosso Cardápio</h2>
+
+    <section>
+      <h3>Cafés</h3>
+      <ul>
+        <li>Espresso Clássico — R$ 8 <button onclick="adicionarCarrinho('Espresso Clássico', 8)">🛒</button></li>
+        <li>Latte Dourado — R$ 12 <button onclick="adicionarCarrinho('Latte Dourado', 12)">🛒</button></li>
+        <li>Mocha Ember — R$ 14 <button onclick="adicionarCarrinho('Mocha Ember', 14)">🛒</button></li>
+      </ul>
+    </section>
+
+    <a href="carrinho.html" class="voltar">🛍️ Ver Carrinho</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
